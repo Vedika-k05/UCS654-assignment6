@@ -82,18 +82,9 @@ blocking during mashup generation
 **Step 5: Email Delivery** - Uses SMTP over SSL - Sends ZIP file as
 email attachment
 
-------------------------------------------------------------------------
-
 ## 4. Results
 
-### 4.1 Sample Execution (Program 1)
-
-  Singer Name    Videos   Duration (sec)   Output File   Status
-  -------------- -------- ---------------- ------------- ---------
-  Arijit Singh   15       30               output.mp3    Success
-  Sharry Maan    20       25               mashup.mp3    Success
-
-### 4.2 Web Application Output
+### 4.1 Web Application Output
 
 -   User submits form\
 -   Mashup is generated\
@@ -101,6 +92,7 @@ email attachment
 -   Email received successfully with attachment
 
 ------------------------------------------------------------------------
+
 
 
 
