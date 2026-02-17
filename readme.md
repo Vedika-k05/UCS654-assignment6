@@ -4,11 +4,11 @@
 
 The objective of this assignment is to:
 
--   Download N videos of a given singer from YouTube (N \> 10)\
--   Convert downloaded videos into audio files\
--   Cut first Y seconds of each audio (Y \> 20 seconds)\
--   Merge all clipped audios into a single mashup file\
--   Provide both CLI and Web interfaces\
+-   Download N videos of a given singer from YouTube (N \> 10)
+-   Convert downloaded videos into audio files
+-   Cut first Y seconds of each audio (Y \> 20 seconds)
+-   Merge all clipped audios into a single mashup file
+-   Provide both CLI and Web interfaces
 -   Send the final mashup file via email in ZIP format (Web Version)
 
 ------------------------------------------------------------------------
@@ -30,9 +30,9 @@ python 102313060.py "Arijit Singh" 15 30 output.mp3
 
 The program performs the following checks:
 
--   Correct number of parameters\
--   NumberOfVideos must be greater than 10\
--   AudioDuration must be greater than 20\
+-   Correct number of parameters
+-   NumberOfVideos must be greater than 10
+-   AudioDuration must be greater than 20
 -   Proper exception handling for invalid inputs
 
 ### 2.3 Methodology
@@ -57,9 +57,9 @@ final mashup as MP3
 
 The web application allows users to:
 
--   Enter singer name\
--   Enter number of videos (\>10)\
--   Enter duration (\>20 seconds)\
+-   Enter singer name
+-   Enter number of videos (\>10)
+-   Enter duration (\>20 seconds)
 -   Enter valid email address
 
 The mashup is generated in background and sent to the provided email in
@@ -86,12 +86,13 @@ email attachment
 
 ### 4.1 Web Application Output
 
--   User submits form\
--   Mashup is generated\
--   ZIP file created\
+-   User submits form
+-   Mashup is generated
+-   ZIP file created
 -   Email received successfully with attachment
 
 ------------------------------------------------------------------------
+
 
 
 
